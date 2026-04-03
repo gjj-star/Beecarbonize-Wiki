@@ -1,0 +1,471 @@
+/* 设置网页背景壁纸 */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #141414;
+    background-image: url('/images/img008.png');
+    background-repeat: repeat;
+    background-size: auto;
+    background-attachment: fixed;
+    background-position: center;
+    background-blend-mode: overlay;
+}
+
+/* 主内容区域，留出导航栏高度 */
+.page-content {
+    padding-top: 90px;
+    min-height: calc(100vh - 90px);
+}
+
+/* 通用样式 */
+header.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #28a12c;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    transition: top 0.3s ease-in-out;
+}
+
+header.navbar.hidden {
+    top: -120px;
+}
+
+#BEE_LOGO {
+    height: 50px;
+    margin-right: 10px;
+}
+
+#WORD_LOGO {
+    height: 50px;
+    margin: 0 auto;
+}
+
+header .logo h1 {
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: rgba(231, 253, 0, 0.9);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+nav a:hover, nav a.router-link-active {
+    color: rgba(231, 253, 0, 0.5);
+}
+
+/* 轮播图样式 */
+.carousel {
+    position: relative;
+    overflow: hidden;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.carousel-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.carousel-buttons {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+.carousel-buttons button {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.carousel-buttons button:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-image:hover {
+    transform: scale(1.1);
+    filter: brightness(1.1);
+}
+
+.event-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: space-around;
+    max-width: 1800px;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+.event {
+    flex: 1 1 22%;
+    max-width: 23%;
+    background: rgba(231, 253, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.event img {
+    width: 25%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.event:hover {
+    transform: scale(1.2);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.event:hover img {
+    transform: scale(1.2);
+}
+
+.event p {
+    font-weight: bolder;
+    color: #1c1c1c;
+}
+
+/* 卡片布局样式 */
+.card-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: space-around;
+    max-width: 1800px;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+.card {
+    flex: 1 1 22%;
+    max-width: 300px;
+    background: rgba(231, 253, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.card img {
+    width: 80%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.2);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 1.2em;
+    color: #201e1e;
+}
+
+.card p {
+    font-size: 1.2em;
+    font-weight: bolder;
+    color: #1c1c1c;
+    padding: 0 10px;
+    line-height: 1.5;
+}
+
+/* 页脚 */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.discussion textarea {
+    resize: none;
+    width: 80%;
+    height: 200px;
+    overflow: auto;
+}
+
+/* 通用内容区块 */
+.card-detail, .mechanic, .mechanics, .cards, .events, .tips, .discussion, .contact {
+    background-color: rgba(231, 253, 0, 0.5);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 90%;
+    margin: 20px auto;
+    color: #141414;
+}
+
+.mechanic:hover {
+    background-color: rgba(231, 253, 0, 0.5);
+}
+
+#strategy h2, .card-detail, .mechanic, .mechanics, .cards, .events, .tips, .discussion, .contact h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+#strategy p, .card-detail, .mechanic, .mechanics, .cards, .events, .tips, .discussion, .contact p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+.cards:hover, .mechanics:hover, .mechanic:hover {
+    background-color: rgba(231, 253, 0, 0.5);
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card_encyclopedia .card {
+    flex: 1 1 10%;
+    max-width: 170px;
+}
+
+.card_encyclopedia a, section a, #strategy a {
+    display: inline-block;
+    text-decoration: none;
+    color: #141414;
+}
+
+/* 卡牌信息布局 */
+.card-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.card-image img {
+    max-width: 400px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-description {
+    flex: 1;
+    text-indent: 2em;
+}
+
+.card-description h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.card-description p {
+    font-size: 2em;
+    line-height: 1.6;
+}
+
+.card-description-text_1 {
+    margin-left: 2em;
+    text-indent: 2em;
+}
+
+.card-description-text_2 {
+    margin-left: 4em;
+    text-indent: -2em;
+}
+
+.card-description-text_3 {
+    margin-left: 4em;
+    text-indent: -2em;
+}
+
+/* 返回按钮 */
+.back-button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f4ca16;
+    color: #141414;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.btn-back:hover {
+    background-color: #8f741c;
+}
+
+textarea {
+    background-color: #c8c7c7;
+    color: #141414;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+textarea:focus {
+    background-color: #ffffff;
+    border-color: #f4ca16;
+    outline: none;
+    box-shadow: 0 0 5px rgba(244, 202, 22, 0.5);
+}
+
+#discussion button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f4ca16;
+    color: #141414;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+#carbon-emission img {
+    width: 90%;
+}
+
+#hard-level img {
+    width: 400px;
+}
+
+.h9 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+#points img {
+    width: 100px;
+}
+
+#strategy img {
+    width: 200px;
+}
+
+#strategy a {
+    width: 30%;
+    margin: 20px;
+    text-align: center;
+}
+
+#commentBox {
+    width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#submitComment {
+    align-self: flex-end;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#submitComment:hover {
+    background-color: #0056b3;
+}
+
+.comments-section {
+    margin-top: 20px;
+}
+
+.comment {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.comment-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* bee_logo样式 */
+.bee_logo h1 {
+    display: flex;
+    align-items: center;
+    color: white;
+    margin: 0;
+    font-size: 1.2em;
+}
